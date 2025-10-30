@@ -1,0 +1,17 @@
+{
+  "name": "Loja Dashboard - Controle de Fornecedores",
+  "short_name": "Loja Dashboard",
+  "description": "Sistema de controle de fornecedores e compras para loja",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#db2777",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
